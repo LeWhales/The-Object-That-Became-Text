@@ -8,3 +8,6 @@ if (storedPreferences) {
   const savedPreferences = JSON.parse(storedPreferences);
   console.log(savedPreferences.theme);
 }
+if (storedPreferences === null) {
+  console.warn("Preferences are missing.");
+}
