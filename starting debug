@@ -1,0 +1,4 @@
+const preferences = { theme: "dark", compact: true };
+localStorage.setItem("preferences", preferences);
+const saved = localStorage.getItem("preferences");
+console.log(saved.theme);
